@@ -1,0 +1,3 @@
+Vialattea Explorer V8.4 Mobile
+
+Pubblicare TUTTI i file di questo ZIP nella stessa cartella su un sito HTTPS (ad es. GitHub Pages). Aprire index.html da Chrome Samsung e usare menu > Aggiungi a schermata Home > Installa. Concedere permesso posizione. La chiave MapTiler va inserita dall utente e protetta con restrizioni dominio. Non usare per navigazione sciistica. Il PDF del bollettino non aggiorna automaticamente gli stati: resta il limite della V8.3.1. Per mappe e librerie serve connessione Internet; la cache PWA non garantisce funzionamento offline completo. Visual in this file was generated with Microsoft Copilot.
