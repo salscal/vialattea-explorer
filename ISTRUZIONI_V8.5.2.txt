@@ -1,0 +1,1 @@
+V8.5.2: spunte e croci anche sugli impianti; centratura e contorno giallo alla selezione; riquadro data acquisizione Digisnow sulla mappa. Dati storici, NON live. Caricare tutti i file nella radice GitHub Pages e mantenere le icone PNG.
