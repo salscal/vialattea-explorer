@@ -1,0 +1,1 @@
+Correzioni: in modalita grigio chiaro nascoste spunte/croci; per impianti simbolo operativo separato da icona tipologia; evidenziatore rimosso alla chiusura scheda. Dati Digisnow storici, NON live.
