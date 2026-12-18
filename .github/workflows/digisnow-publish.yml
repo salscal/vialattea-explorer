@@ -1,0 +1,64 @@
+name: Digisnow - pubblicazione automatica
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 7,9,11,13,14 * 12,1,2,3,4 *'
+permissions:
+  contents: write
+concurrency:
+  group: digisnow-publish
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa browser
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Acquisisci e valida
+        env:
+          CI: 'true'
+        run: |
+          python estrai_bollettino_digisnow_v8_ci.py
+          python genera_digisnow_status.py
+          python - <<'PY'
+          import json,datetime,shutil
+          from zoneinfo import ZoneInfo
+          p='digisnow-status_generato.json'
+          data=json.load(open(p,encoding='utf-8'))
+          report=json.load(open('report_conversione_digisnow.json',encoding='utf-8'))
+          assert report['extracted']==399 and report['mapped']==397 and len(report['excluded'])==2
+          assert len(data['assets'])==397
+          stamp=datetime.datetime.fromisoformat(data['captured'])
+          now=datetime.datetime.now(ZoneInfo('Europe/Rome'))
+          assert abs((now-stamp).total_seconds())<3600, 'Bollettino non recente'
+          data['assets']=[x for x in data['assets'] if x['status']!='unknown']
+          with open('digisnow-status.json','w',encoding='utf-8') as f:json.dump(data,f,ensure_ascii=False,indent=2)
+          PY
+      - name: Pubblica solo se valido
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add digisnow-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Aggiorna bollettino Digisnow'
+            git push
+          fi
+      - name: Report diagnostico
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: digisnow-publish-${{ github.run_number }}
+          path: |
+            report_conversione_digisnow.json
+            report_estrazione_v8.csv
+          if-no-files-found: warn
+          retention-days: 7
