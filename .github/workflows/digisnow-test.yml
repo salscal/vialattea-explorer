@@ -1,4 +1,4 @@
-name: .github/workflows/digisnow-test.yml
+name: Digisnow - prova senza pubblicazione
 on:
   workflow_dispatch:
   schedule:
