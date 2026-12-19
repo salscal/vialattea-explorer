@@ -1,6 +1,6 @@
 {
   "source": "Digisnow public bulletin via Playwright V8",
-  "captured": "2026-12-19T08:59:30.219068+01:00",
+  "captured": "2026-12-19T10:53:51.057033+01:00",
   "assets": [
     {
       "kind": "lift",
@@ -383,7 +383,7 @@
     {
       "kind": "slope",
       "id": "BABY-SX-BIS",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1637,7 +1637,7 @@
     {
       "kind": "slope",
       "id": "100-NERA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1769,7 +1769,7 @@
     {
       "kind": "slope",
       "id": "95-BASSA-BIS",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1781,7 +1781,7 @@
     {
       "kind": "slope",
       "id": "95-VAR-GIMONT",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
