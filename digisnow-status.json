@@ -1,6 +1,6 @@
 {
   "source": "Digisnow public bulletin via Playwright V8",
-  "captured": "2026-12-19T14:54:33.156232+01:00",
+  "captured": "2026-12-19T15:51:19.890891+01:00",
   "assets": [
     {
       "kind": "lift",
@@ -1895,7 +1895,7 @@
     {
       "kind": "slope",
       "id": "RACC-100-BIS-GIMONT",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1919,7 +1919,7 @@
     {
       "kind": "slope",
       "id": "RACC-SERRA-GRANET-90",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -2141,7 +2141,7 @@
     {
       "kind": "slope",
       "id": "CHEMIN-LUDIQUE",
-      "status": "open",
+      "status": "closed",
       "updated": null
     },
     {
