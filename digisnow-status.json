@@ -1,6 +1,6 @@
 {
   "source": "Digisnow public bulletin via Playwright V8",
-  "captured": "2026-12-18T17:25:20.600828+01:00",
+  "captured": "2026-12-19T08:59:30.219068+01:00",
   "assets": [
     {
       "kind": "lift",
@@ -233,7 +233,7 @@
     {
       "kind": "slope",
       "id": "4",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -245,7 +245,7 @@
     {
       "kind": "slope",
       "id": "4-BLU",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -287,7 +287,7 @@
     {
       "kind": "slope",
       "id": "67",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1421,7 +1421,7 @@
     {
       "kind": "slope",
       "id": "79-MEDIA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
