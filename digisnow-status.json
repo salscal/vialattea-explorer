@@ -1,6 +1,6 @@
 {
   "source": "Digisnow public bulletin via Playwright V8",
-  "captured": "2026-12-20T10:53:11.509018+01:00",
+  "captured": "2026-12-20T12:49:57.103807+01:00",
   "assets": [
     {
       "kind": "lift",
@@ -41,7 +41,7 @@
     {
       "kind": "lift",
       "id": "22",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
