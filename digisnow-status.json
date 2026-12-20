@@ -1,6 +1,6 @@
 {
   "source": "Digisnow public bulletin via Playwright V8",
-  "captured": "2026-12-19T15:51:19.890891+01:00",
+  "captured": "2026-12-20T10:53:11.509018+01:00",
   "assets": [
     {
       "kind": "lift",
@@ -155,6 +155,12 @@
     {
       "kind": "slope",
       "id": "10-BASSA",
+      "status": "open",
+      "updated": null
+    },
+    {
+      "kind": "slope",
+      "id": "2-§",
       "status": "open",
       "updated": null
     },
@@ -317,13 +323,13 @@
     {
       "kind": "slope",
       "id": "8-ALTA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
       "kind": "slope",
       "id": "8-BASSA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -389,13 +395,13 @@
     {
       "kind": "slope",
       "id": "BIMBO-ALTA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
       "kind": "slope",
       "id": "BIMBO-BASSA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -659,7 +665,7 @@
     {
       "kind": "lift",
       "id": "6",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -737,7 +743,7 @@
     {
       "kind": "slope",
       "id": "11-TRIS",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -791,7 +797,7 @@
     {
       "kind": "slope",
       "id": "13-BIS",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -923,7 +929,7 @@
     {
       "kind": "slope",
       "id": "29-TRIS-BASSA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1013,7 +1019,7 @@
     {
       "kind": "slope",
       "id": "48-ALTA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1079,7 +1085,7 @@
     {
       "kind": "slope",
       "id": "BOULEVARD-ALTO",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1091,7 +1097,7 @@
     {
       "kind": "slope",
       "id": "BROUSSAILLES-BASSA",
-      "status": "open",
+      "status": "closed",
       "updated": null
     },
     {
@@ -1169,7 +1175,7 @@
     {
       "kind": "slope",
       "id": "RACC-TP-11-BASSA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1187,7 +1193,7 @@
     {
       "kind": "slope",
       "id": "VAR-MOLLINO",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1319,7 +1325,7 @@
     {
       "kind": "slope",
       "id": "70-MEDIA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1601,13 +1607,13 @@
     {
       "kind": "slope",
       "id": "100-ALTA-BIS",
-      "status": "open",
+      "status": "closed",
       "updated": null
     },
     {
       "kind": "slope",
       "id": "100-ALTA-TRIS",
-      "status": "open",
+      "status": "closed",
       "updated": null
     },
     {
@@ -1793,7 +1799,7 @@
     {
       "kind": "slope",
       "id": "97-BASSA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -2141,7 +2147,7 @@
     {
       "kind": "slope",
       "id": "CHEMIN-LUDIQUE",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
