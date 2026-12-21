@@ -1,6 +1,6 @@
 {
   "source": "Digisnow public bulletin via Playwright V8",
-  "captured": "2026-12-21T15:19:16.769234+01:00",
+  "captured": "2026-12-21T16:12:08.211504+01:00",
   "assets": [
     {
       "kind": "lift",
@@ -2153,7 +2153,7 @@
     {
       "kind": "slope",
       "id": "CHEMIN-LUDIQUE",
-      "status": "open",
+      "status": "closed",
       "updated": null
     },
     {
