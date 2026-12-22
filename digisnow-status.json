@@ -1,6 +1,6 @@
 {
   "source": "Digisnow public bulletin via Playwright V8",
-  "captured": "2026-12-22T09:23:11.358421+01:00",
+  "captured": "2026-12-22T11:05:53.889629+01:00",
   "assets": [
     {
       "kind": "lift",
@@ -1756,6 +1756,12 @@
     },
     {
       "kind": "slope",
+      "id": "93-TRIS",
+      "status": "open",
+      "updated": null
+    },
+    {
+      "kind": "slope",
       "id": "94",
       "status": "open",
       "updated": null
@@ -2057,7 +2063,7 @@
     {
       "kind": "lift",
       "id": "99",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
