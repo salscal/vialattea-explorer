@@ -1,6 +1,6 @@
 {
   "source": "Digisnow public bulletin via Playwright V8",
-  "captured": "2026-12-21T16:12:08.211504+01:00",
+  "captured": "2026-12-22T09:23:11.358421+01:00",
   "assets": [
     {
       "kind": "lift",
@@ -257,7 +257,7 @@
     {
       "kind": "slope",
       "id": "5-BASSA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -437,7 +437,7 @@
     {
       "kind": "slope",
       "id": "BLVD-PRINCIPI",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1756,12 +1756,6 @@
     },
     {
       "kind": "slope",
-      "id": "93-TRIS",
-      "status": "open",
-      "updated": null
-    },
-    {
-      "kind": "slope",
       "id": "94",
       "status": "open",
       "updated": null
@@ -2063,7 +2057,7 @@
     {
       "kind": "lift",
       "id": "99",
-      "status": "open",
+      "status": "closed",
       "updated": null
     },
     {
@@ -2153,7 +2147,7 @@
     {
       "kind": "slope",
       "id": "CHEMIN-LUDIQUE",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -2165,7 +2159,7 @@
     {
       "kind": "slope",
       "id": "CLUB-GEANT",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
