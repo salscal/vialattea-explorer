@@ -1,6 +1,6 @@
 {
   "source": "Digisnow public bulletin via Playwright V8",
-  "captured": "2026-12-22T15:17:56.532948+01:00",
+  "captured": "2026-12-22T16:07:20.646614+01:00",
   "assets": [
     {
       "kind": "lift",
@@ -2231,7 +2231,7 @@
     {
       "kind": "slope",
       "id": "MONTQUITAINE",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
