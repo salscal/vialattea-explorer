@@ -1,6 +1,6 @@
 {
   "source": "Digisnow public bulletin via Playwright V8",
-  "captured": "2026-12-23T12:58:46.692112+01:00",
+  "captured": "2026-12-23T15:18:54.587361+01:00",
   "assets": [
     {
       "kind": "lift",
@@ -587,7 +587,7 @@
     {
       "kind": "slope",
       "id": "STANDARD-§",
-      "status": "open",
+      "status": "closed",
       "updated": null
     },
     {
@@ -1991,7 +1991,7 @@
     {
       "kind": "lift",
       "id": "102",
-      "status": "open",
+      "status": "closed",
       "updated": null
     },
     {
@@ -2111,7 +2111,7 @@
     {
       "kind": "slope",
       "id": "CH-ROCHER-ROUGE",
-      "status": "open",
+      "status": "closed",
       "updated": null
     },
     {
@@ -2345,7 +2345,7 @@
     {
       "kind": "slope",
       "id": "TETRAS",
-      "status": "open",
+      "status": "closed",
       "updated": null
     },
     {
@@ -2363,7 +2363,7 @@
     {
       "kind": "slope",
       "id": "TROIS-SCIES",
-      "status": "open",
+      "status": "closed",
       "updated": null
     },
     {
