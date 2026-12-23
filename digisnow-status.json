@@ -1,6 +1,6 @@
 {
   "source": "Digisnow public bulletin via Playwright V8",
-  "captured": "2026-12-22T16:07:20.646614+01:00",
+  "captured": "2026-12-23T09:24:44.603579+01:00",
   "assets": [
     {
       "kind": "lift",
@@ -17,7 +17,7 @@
     {
       "kind": "lift",
       "id": "27",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -119,7 +119,7 @@
     {
       "kind": "lift",
       "id": "tp-jolly-sx-coperto",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -197,7 +197,7 @@
     {
       "kind": "slope",
       "id": "3-VARIANTE-4",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -239,7 +239,7 @@
     {
       "kind": "slope",
       "id": "4-BIS",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -431,7 +431,7 @@
     {
       "kind": "slope",
       "id": "BLVD-N-NUBE",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -455,7 +455,7 @@
     {
       "kind": "slope",
       "id": "KA-OLIMPICA-§",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -545,7 +545,7 @@
     {
       "kind": "slope",
       "id": "RACC-68-ALTA-AQUILA-NERA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -611,7 +611,7 @@
     {
       "kind": "slope",
       "id": "TUNNERL-GARNEL",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -821,7 +821,7 @@
     {
       "kind": "slope",
       "id": "15",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1097,7 +1097,7 @@
     {
       "kind": "slope",
       "id": "BROUSSAILLES-BASSA",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -1991,7 +1991,7 @@
     {
       "kind": "lift",
       "id": "102",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
@@ -2045,7 +2045,7 @@
     {
       "kind": "lift",
       "id": "101",
-      "status": "closed",
+      "status": "open",
       "updated": null
     },
     {
